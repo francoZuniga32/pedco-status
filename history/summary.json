@@ -12,7 +12,7 @@
     "uptimeYear": "98.87%",
     "time": 4676,
     "timeDay": 3277,
-    "timeWeek": 2766,
+    "timeWeek": 2705,
     "timeMonth": 2663,
     "timeYear": 3994,
     "dailyMinutesDown": {
@@ -50,7 +50,7 @@
     "uptimeYear": "96.10%",
     "time": 1997,
     "timeDay": 2269,
-    "timeWeek": 2252,
+    "timeWeek": 2193,
     "timeMonth": 2135,
     "timeYear": 1979,
     "dailyMinutesDown": {
@@ -169,15 +169,15 @@
     "url": "https://wguarani.uncoma.edu.ar/",
     "icon": "https://icons.duckduckgo.com/ip3/wguarani.uncoma.edu.ar.ico",
     "slug": "siu-guarani-fai",
-    "status": "up",
-    "uptime": "45.24%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "45.34%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "92.63%",
-    "uptimeYear": "45.24%",
+    "uptimeYear": "45.34%",
     "time": 2336,
     "timeDay": 2836,
-    "timeWeek": 2951,
+    "timeWeek": 2835,
     "timeMonth": 2497,
     "timeYear": 2336,
     "dailyMinutesDown": {
@@ -357,7 +357,8 @@
       "2026-11-24": 743,
       "2026-11-25": 518,
       "2026-11-26": 276,
-      "2026-12-07": 726
+      "2026-12-07": 726,
+      "2026-12-20": 1
     }
   },
   {
@@ -365,15 +366,15 @@
     "url": "https://wguarani.uncoma.edu.ar/autogestion/",
     "icon": "https://icons.duckduckgo.com/ip3/wguarani.uncoma.edu.ar.ico",
     "slug": "debian-fai",
-    "status": "up",
-    "uptime": "91.90%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "91.91%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "92.87%",
     "uptimeYear": "92.98%",
-    "time": 2034,
+    "time": 2028,
     "timeDay": 995,
-    "timeWeek": 961,
+    "timeWeek": 933,
     "timeMonth": 817,
     "timeYear": 1303,
     "dailyMinutesDown": {
@@ -420,7 +421,8 @@
       "2026-11-24": 743,
       "2026-11-25": 518,
       "2026-11-26": 181,
-      "2026-12-07": 721
+      "2026-12-07": 721,
+      "2026-12-20": 0
     }
   },
   {
@@ -429,10 +431,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/cefai.fi.uncoma.edu.ar.ico",
     "slug": "cefai",
     "status": "up",
-    "uptime": "87.00%",
+    "uptime": "87.02%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "82.37%",
-    "uptimeMonth": "20.33%",
+    "uptimeWeek": "90.78%",
+    "uptimeMonth": "22.27%",
     "uptimeYear": "79.76%",
     "time": 1686,
     "timeDay": 1269,
